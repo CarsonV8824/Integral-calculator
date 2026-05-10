@@ -4,6 +4,10 @@
 #include <cmath>
 #include <algorithm>
 
+bool isRational(std::string function) {
+    return false;
+}
+
 std::vector<std::string> splitString(std::string &function) {
 
     std::string newFunction;
@@ -115,6 +119,7 @@ double integrateTerm(double &coe, double &pow, int &b, int &a) {
     return sum * change;
 }
 
+
 int main() {
 
     std::string inputFunction;
@@ -129,7 +134,6 @@ int main() {
 
     std::vector<std::string> splitFunction = splitString(inputFunction);
     
-
     double final_answer;
     for (std::string func : splitFunction) {
         double coefficent = getCoefficent(func);
